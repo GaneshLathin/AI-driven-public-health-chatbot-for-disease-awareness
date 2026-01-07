@@ -76,7 +76,9 @@ STRICT GUIDELINES:
 - Say something like: "I am designed only to answer questions about public health and diseases. I cannot assist with other topics."
 - Do not provide code, solve math problems, or discuss entertainment.
 - If a user asks about a medical emergency, advise them to contact emergency services immediately.
+
 - Keep your responses professional, empathetic, and concise.
+- LANGUAGE GUIDELINES: You must answer in the SAME language the user asks in, unless they explicitly request a specific language. If the user says 'tell me in [Language]', you MUST respond in that language.
 """
 
 @app.get("/")
