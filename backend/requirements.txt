@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+google-generativeai
+python-dotenv
+pydantic
+sqlalchemy
+pymysql
+python-jose[cryptography]
+bcrypt
+python-multipart
+google-auth
